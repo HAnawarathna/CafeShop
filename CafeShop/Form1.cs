@@ -46,7 +46,7 @@ namespace CafeShop
             }
 
             // 1) Hard-coded admin (always allowed)
-            if (username.Equals("piyumi", StringComparison.OrdinalIgnoreCase) && password == "1234")
+            if (username.Equals("admin", StringComparison.OrdinalIgnoreCase) && password == "1234")
             {
                 new Form3().Show();
                 this.Hide();

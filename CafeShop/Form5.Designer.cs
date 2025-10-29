@@ -290,9 +290,9 @@
             this.label4.Location = new System.Drawing.Point(178, 207);
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(70, 25);
+            this.label4.Size = new System.Drawing.Size(91, 25);
             this.label4.TabIndex = 65;
-            this.label4.Text = "Piyumi";
+            this.label4.Text = "Hasanga";
             // 
             // label3
             // 
